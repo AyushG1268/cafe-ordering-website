@@ -1,0 +1,244 @@
+
+:root {
+    --brown: #38261d;
+    --coffee: #6f4430;
+    --cream: #f7efe5;
+    --paper: #fffdf9;
+    --line: #eadfd4;
+    --accent: #b86b3d;
+    --pending: #8b7a70;
+    --preparing: #b86b3d;
+    --ready: #2f8f4e;
+    --delivered: #4a4a4a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #f5eadc, #fffdf8);
+    color: var(--brown);
+    margin: 0;
+    padding: 24px 16px;
+}
+
+.wrap {
+    max-width: 760px;
+    margin: auto;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin: 0 0 4px;
+}
+
+.sub {
+    color: #705f55;
+    margin: 0 0 24px;
+}
+
+.pin-gate {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px;
+    text-align: center;
+    max-width: 360px;
+    margin: 60px auto;
+}
+
+.pin-gate input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-size: 18px;
+    text-align: center;
+    letter-spacing: 4px;
+    margin: 14px 0;
+}
+
+.pin-gate button {
+    width: 100%;
+    border: 0;
+    background: var(--brown);
+    color: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.pin-note {
+    font-size: 11px;
+    color: #a0897c;
+    margin-top: 14px;
+}
+
+.lookup {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 26px;
+    flex-wrap: wrap;
+}
+
+.lookup input {
+    flex: 1;
+    min-width: 180px;
+    padding: 13px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.lookup button {
+    border: 0;
+    background: var(--brown);
+    color: #fff;
+    padding: 13px 18px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 18px rgba(75, 42, 25, 0.06);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.oid {
+    font-family: "Courier New", monospace;
+    font-weight: 700;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.status-Pending {
+    background: var(--pending);
+}
+
+.status-Preparing {
+    background: var(--preparing);
+}
+
+.status-Ready {
+    background: var(--ready);
+}
+
+.status-Delivered {
+    background: var(--delivered);
+}
+
+.meta {
+    color: #705f55;
+    font-size: 13px;
+    margin: 6px 0 10px;
+}
+
+.order-items {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 13px;
+}
+
+.order-items li {
+    display: flex;
+    justify-content: space-between;
+    padding: 4px 0;
+    border-bottom: 1px dashed var(--line);
+}
+
+.order-items li:last-child {
+    border-bottom: none;
+}
+
+.order-note {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 13px;
+    margin: 0 0 14px;
+    color: var(--brown);
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.actions button {
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--brown);
+    padding: 9px 14px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.actions button.active {
+    background: var(--brown);
+    color: #fff;
+    border-color: var(--brown);
+}
+
+.actions button:hover {
+    background: var(--cream);
+}
+
+.empty {
+    text-align: center;
+    color: #8b7a70;
+    padding: 40px 10px;
+}
+
+.refresh-note {
+    text-align: center;
+    color: #a0897c;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: 25px;
+    transform: translate(-50%, 100px);
+    opacity: 0;
+    background: var(--brown);
+    color: white;
+    padding: 13px 20px;
+    border-radius: 10px;
+    z-index: 100000;
+    transition: 0.25s;
+}
+
+.toast.show {
+    transform: translate(-50%, 0);
+    opacity: 1;
+}
