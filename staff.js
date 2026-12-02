@@ -1,5 +1,5 @@
 (function(){
-  
+  // ===== CONFIG =====
   const API_URL = "https://script.google.com/macros/s/AKfycbwhys60AyKvup5FVFL4u5pbAzyHOU5pfYLT7GKOSDKyR0ea4NstZJzzgQHAtEY8lf3v/exec"; // same URL as ORDER_API_URL
   const STAFF_PIN = "1268"; 
 

@@ -1,4 +1,4 @@
- 
+ <script>
         // nav scroll state
         const nav = document.getElementById('siteNav');
         window.addEventListener('scroll', () => {
@@ -87,4 +87,4 @@
             showToast('Message sent — thanks for reaching out!');
             form.reset();
         });
-   
+    </script>
