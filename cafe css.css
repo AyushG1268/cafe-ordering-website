@@ -980,6 +980,11 @@
 
 /* ===== GITHUB PAGES VISIBILITY FIX ===== */
 
+
+} /* Close the existing responsive media query */
+
+/* ===== GITHUB PAGES VISIBILITY FIX ===== */
+
 html,
 body {
     min-height: 100%;
@@ -989,11 +994,13 @@ body {
     overflow-x: hidden;
 }
 
+/* Keep all website content visible on desktop and mobile */
 .reveal,
 .reveal.in {
     opacity: 1 !important;
     visibility: visible !important;
     transform: none !important;
+    display: block;
 }
 
 .hero,
@@ -1005,7 +1012,7 @@ footer {
     visibility: visible !important;
 }
 
-/* Ensure text and buttons are not hidden */
+/* Keep headings, text and buttons visible */
 .hero h1,
 .hero p,
 .about h2,
@@ -1022,12 +1029,9 @@ footer {
     visibility: visible !important;
 }
 
-/* Keep images from affecting content visibility */
 img {
     max-width: 100%;
 }
-
-
 
 
         }
